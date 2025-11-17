@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PFP Forge – AI Avatar Maker</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>PFP <span>Forge</span></h1>
+    <p>Upload selfie → pick vibe → get fire PFPs</p>
+
+    <div class="upload-box" id="dropZone">
+      <input type="file" id="imageUpload" accept="image/*" hidden />
+      <p>📸 Drop selfie or click</p>
+    </div>
+
+    <div id="styleSelect" class="hidden">
+      <select id="style">
+        <option value="anime">Anime Glow</option>
+        <option value="egirl">E-Girl Vibes</option>
+        <option value="vsco">VSCO Filter</option>
+        <option value="cyberpunk">Cyberpunk 2077</option>
+        <option value="sketch">Pencil Sketch</option>
+      </select>
+      <button id="generateBtn">Generate 5 PFPs 🔥</button>
+    </div>
+
+    <div id="results" class="hidden"></div>
+    <div id="loading" class="hidden">Generating magic... ⏳</div>
+
+    <div class="footer">
+      <p>Made by <a href="https://yourwebsite.com" target="_blank">You</a> • <a href="#" id="proLink">Remove Watermark ($3)</a></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
